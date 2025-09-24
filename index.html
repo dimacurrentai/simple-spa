@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simple SPA</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <h1>Simple Single-Page App</h1>
+    <button id="themeToggle" aria-label="Toggle theme">🌙 Dark</button>
+  </header>
+
+  <main class="app-main">
+    <section class="card" id="counterSection">
+      <h2>Counter</h2>
+      <div class="counter-display" id="counterValue">0</div>
+      <div class="row">
+        <button id="incrementBtn">+1</button>
+        <button id="decrementBtn">-1</button>
+        <button id="resetBtn">Reset</button>
+      </div>
+    </section>
+
+    <section class="card" id="todoSection">
+      <h2>Todo List</h2>
+      <form id="todoForm" autocomplete="off">
+        <input id="todoInput" type="text" placeholder="Add a task..." aria-label="New task" />
+        <button type="submit">Add</button>
+      </form>
+      <ul id="todoList" class="todo-list" aria-live="polite"></ul>
+      <div class="row small">
+        <button id="clearCompleted">Clear completed</button>
+        <span id="itemsLeft" class="muted"></span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <span>Built with vanilla JS.</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
