@@ -25,3 +25,23 @@ What’s inside
 - app.js — theme toggle, counter, and todo list logic (with localStorage persistence)
 
 No build step is required. Any modern browser will work.
+
+Deploy to GitHub Pages via GitHub Actions
+
+1) Push to main (or trigger manually)
+- This repo includes a workflow at .github/workflows/deploy-pages.yml.
+- On every push to the main branch (and on manual workflow_dispatch), it will deploy the contents of this repo to GitHub Pages.
+
+2) One-time repo setup (owner/maintainer)
+- Go to Settings → Pages.
+- Ensure “Source: GitHub Actions” is selected. The workflow will create/update the deployment environment automatically.
+
+3) Your site URL
+- After the first successful run, your site will be available at:
+  - https://<your-username>.github.io/<your-repo>/
+- The workflow output will also show the exact URL as the environment URL.
+
+Notes
+- The project is a static site (index.html, styles.css, app.js). No build is needed.
+- A .nojekyll file is included so assets are served as-is (disables Jekyll processing).
+- If you use a custom domain, configure it in Settings → Pages and add your DNS records accordingly.
